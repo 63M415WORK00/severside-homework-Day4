@@ -17,7 +17,7 @@ app.use('/api', productRoutes);
 app.use('/', webRoutes);
 
 // Swagger Ui
-app.use('api-docs', swaggerUi.serve, swaggerUi.setup(swaggerSpec));
+app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(swaggerSpec));
 
 // Start server
 app.listen(PORT, () => {
